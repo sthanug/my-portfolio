@@ -1,19 +1,190 @@
+
 <!DOCTYPE html>
 <html>
 	<head>
 		<title>My Portfolio</title>
-	</head> <script src="https://cdn.tailwindcss.com"></script>
-	<body>
-        <body class="text-center bg-[#f5f5b8] p-6">
+		<script src="https://cdn.tailwindcss.com"></script>
+		<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Lato:wght@400;700&display=swap "
+        <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Lato:wght@400;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet"> rel="stylesheet">
+	</head>
+	<body class="text-center bg-[#f5f5b8] p-6">
 <h1 class="text-[#362304] text-5xl font-bold">
     Hey! My name's 
     <a href="https://github.com/sthanug" 
        class="hover:text-[#ffab00] transition-colors"
-       target="_blank">
+       target="_blank" rel="noopener noreferrer">
         Sthanu!
     </a>
 </h1>
 		<h1 class="text-[#362304] text-2xl font-semibold mt-8">This is my portfolio.</h1>
 		<p class="text-[#5e4017] mt-3 text-lg font-medium px-60">This is also my first HTML project! All my projects I've ever made are here. This is a pretty simple site for now, but I hope that as I learn more, this site will get cooler and cooler!</p>
+        
+<div class="grid grid-cols-3 gap-8 mt-12">
+
+    
+<div class="bg-[#faed8f] rounded-xl overflow-hidden shadow-md">
+
+    <!-- project screenshot -->
+    <img src="screenshots/my-portfolio.png"
+         alt="My Portfolio screenshot"
+         class="w-full h-48 object-cover">
+
+    <div class="p-5">
+
+        <!-- project name -->
+        <h2 class="text-[#362304] text-2xl font-bold">
+            My Portfolio
+        </h2>
+
+        <!-- description -->
+        <p class="text-[#5e4017] mt-3 text-base">
+            My first HTML project! A personal portfolio
+            showcasing the projects I've created.
+            I'll keep updating it as I learn more.
+        </p>
+
+        <!-- buttons -->
+        <div class="flex gap-3 mt-5 justify-center">
+
+            <a href="https://github.com/sthanug/my-portfolio"
+               target="_blank" rel="noopener noreferrer"
+               class="bg-[#362304] text-[#f5f5b8] rounded-lg px-4 py-2 text-sm font-medium hover:bg-[#5e4017] transition-colors">
+                Source Code
+            </a>
+
+            <button onclick="alert('You\'re already here, silly!')"
+                class="bg-[#ffab00] text-[#362304] rounded-lg px-4 py-2 text-sm font-medium hover:bg-[#ff8c00] transition-colors">
+                Visit
+            </button>
+
+        </div>
+    </div>
+</div>
+
+    <!-- project 2 -->
+    <div class="bg-[#26352D] p-1 overflow-hidden"
+style="clip-path: polygon(
+    12px 0, calc(100% - 12px) 0,
+    calc(100% - 12px) 12px, 100% 12px,
+    100% calc(100% - 12px),
+    calc(100% - 12px) calc(100% - 12px),
+    calc(100% - 12px) 100%, 12px 100%,
+    12px calc(100% - 12px), 0 calc(100% - 12px),
+    0 12px, 12px 12px
+);">
+
+<div class="bg-[#19251F]"
+style="clip-path: polygon(
+    12px 0, calc(100% - 12px) 0,
+    calc(100% - 12px) 12px, 100% 12px,
+    100% calc(100% - 12px),
+    calc(100% - 12px) calc(100% - 12px),
+    calc(100% - 12px) 100%, 12px 100%,
+    12px calc(100% - 12px), 0 calc(100% - 12px),
+    0 12px, 12px 12px
+);">
+
+        <img src="screenshots/deliveryball.png"
+        class="w-full h-48 object-cover">
+
+        <div class="p-5">
+            <h2 class="text-[#f4f4f0] text-xl font-bold"
+            style="font-family: 'Press Start 2P', cursive;">Delivery Ball</h2>
+
+             <p class="text-[#F4F4F0] mt-4 text-base"
+           style="font-family: 'Lato', sans-serif;">
+            A 2D arcade delivery game made with Python and Pygame,
+            at Hack Club Haven Morris Plains. Edited and submitted
+            to Hack Club Harvest as well. Deliver packages, avoid
+            cars and pedestrians, build streaks, and get the highest
+            score you can before time runs out.
+        </p>
+
+            <div class="flex gap-3 mt-5 justify-center">
+
+            <a href="https://github.com/sthanug/Delivery-Ball"
+               target="_blank" rel="noopener noreferrer"
+               class="bg-[#26352D] text-[#F4F4F0] px-4 py-2 text-sm font-bold hover:bg-[#35483E] transition-colors"
+               style="clip-path: polygon(
+                   6px 0, calc(100% - 6px) 0,
+                   calc(100% - 6px) 6px, 100% 6px,
+                   100% calc(100% - 6px),
+                   calc(100% - 6px) calc(100% - 6px),
+                   calc(100% - 6px) 100%, 6px 100%,
+                   6px calc(100% - 6px), 0 calc(100% - 6px),
+                   0 6px, 6px 6px
+               );">
+                Source Code
+            </a>
+
+            <a href="https://garnathu.itch.io/delivery-ball"
+               target="_blank" rel="noopener noreferrer"
+               class="bg-[#FF13F0] text-[#F4F4F0] px-4 py-2 text-sm font-bold hover:bg-[#D900D0] transition-colors"
+               style="clip-path: polygon(
+                   6px 0, calc(100% - 6px) 0,
+                   calc(100% - 6px) 6px, 100% 6px,
+                   100% calc(100% - 6px),
+                   calc(100% - 6px) calc(100% - 6px),
+                   calc(100% - 6px) 100%, 6px 100%,
+                   6px calc(100% - 6px), 0 calc(100% - 6px),
+                   0 6px, 6px 6px
+               );">
+                Play
+            </a>
+
+        </div>
+    </div>
+</div>
+</div>
+
+    <!-- project 3 -->
+    <div class="bg-[#faed8f] rounded-xl overflow-hidden shadow-md">
+        <img src="screenshot3.png" class="w-full h-48 object-cover">
+        <div class="p-5">
+            <h2 class="text-[#362304] text-2xl font-bold">Project 3</h2>
+            <p class="text-[#5e4017] mt-3 text-base">
+                Project description goes here.
+            </p>
+            <div class="flex gap-3 mt-5">
+                <a href="#" target="_blank" rel="noopener noreferrer" class="bg-[#362304] text-white rounded-lg px-4 py-2 text-sm">Source Code</a>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="bg-[#ffab00] text-[#362304] rounded-lg px-4 py-2 text-sm">Visit</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+<footer class="bg-[#362304] mt-16 -mx-6 px-6 py-8 text-center">
+
+    <p class="text-[#f5f5b8] text-sm">
+        Licensed under
+        <a href="https://github.com/sthanug/my-portfolio/blob/main/LICENSE"
+           target="_blank" rel="noopener noreferrer"
+           class="text-[#ffab00] hover:underline">
+            GNU General Public License v3.0
+        </a>
+    </p>
+
+    <p class="text-[#f5f5b8] text-sm mt-5">
+        Made by <span class="font-bold">sthanug</span> for
+    </p>
+
+    <div class="flex justify-center items-center gap-8 mt-4">
+
+        <img src="Hack_Club_Flag_Standalone.svg.webp"
+     alt="Hack Club"
+     class="h-12 w-auto">
+
+        <span class="text-white text-3xl italic"
+              style="font-family: 'Instrument Serif', serif;">
+            PHANTOM
+        </span>
+
+    </div>
+
+</footer>
+
+
 	</body>
 </html>
