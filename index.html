@@ -25,7 +25,7 @@
 }
         </style>
 </head>
-	<body class="text-center bg-[#f5f5b8] p-6">
+	<body class="text-center bg-[#f5f5b8] flex min-h-screen flex-col p-6">
 <h1 class="text-[#362304] text-5xl font-bold">
     Hey! My name's 
     <a href="https://github.com/sthanug" 
@@ -191,7 +191,9 @@ style="clip-path: polygon(
 </div>
 
 
-<footer class="bg-[#362304] mt-16 -mx-6 px-6 py-8 text-center">
+<div aria-hidden="true" class="min-h-16 flex-grow"></div>
+
+<footer class="bg-[#362304] -mx-6 -mb-6 px-6 py-8 text-center">
 
     <p class="text-[#f5f5b8] text-sm">
         Licensed under
@@ -208,14 +210,19 @@ style="clip-path: polygon(
 
     <div class="flex justify-center items-center gap-8 mt-4">
 
-        <img src="Hack_Club_Flag_Standalone.svg.webp"
-     alt="Hack Club"
-     class="h-12 w-auto">
+        <a href="https://hackclub.com/"
+           target="_blank" rel="noopener noreferrer">
+            <img src="Hack_Club_Flag_Standalone.svg.webp"
+                 alt="Hack Club"
+                 class="h-12 w-auto">
+        </a>
 
-        <span class="text-white text-3xl italic"
-              style="font-family: 'Instrument Serif', serif;">
+        <a href="https://phantom.hackclub.com"
+           target="_blank" rel="noopener noreferrer"
+           class="text-white text-3xl italic"
+           style="font-family: 'Instrument Serif', serif;">
             PHANTOM
-        </span>
+        </a>
 
     </div>
 
