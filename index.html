@@ -5,7 +5,26 @@
 		<title>My Portfolio</title>
 		<script src="https://cdn.tailwindcss.com"></script>
 		<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Lato:wght@400;700&family=Instrument+Serif:ital@1&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
-	</head>
+        <style>
+@keyframes ball-bounce {
+    0% {
+        transform: translateY(0) scaleX(1.15) scaleY(0.85);
+    }
+    8% {
+        transform: translateY(-8px) scaleX(1) scaleY(1);
+    }
+    45% {
+        transform: translateY(-90px) scaleX(1) scaleY(1);
+    }
+    85% {
+        transform: translateY(-12px) scaleX(1) scaleY(1);
+    }
+    100% {
+        transform: translateY(0) scaleX(1.15) scaleY(0.85);
+    }
+}
+        </style>
+</head>
 	<body class="text-center bg-[#f5f5b8] p-6">
 <h1 class="text-[#362304] text-5xl font-bold">
     Hey! My name's 
@@ -28,7 +47,7 @@
          alt="My Portfolio screenshot"
          class="w-full h-48 object-cover">
 
-    <div class="p-5">
+    <div class="p-5 relative z-10">
 
         <!-- project name -->
         <h2 class="text-[#362304] text-2xl font-bold">
@@ -72,7 +91,7 @@ style="clip-path: polygon(
     0 12px, 12px 12px
 );">
 
-<div class="bg-[#19251F]"
+<div class="bg-[#19251F] h-full min-h-[400px] relative overflow-hidden"
 style="clip-path: polygon(
     12px 0, calc(100% - 12px) 0,
     calc(100% - 12px) 12px, 100% 12px,
@@ -83,11 +102,10 @@ style="clip-path: polygon(
     0 12px, 12px 12px
 );">
 
-        <img src="screenshots/deliveryball.png"
-        class="w-full h-48 object-cover">
+        
 
         <div class="p-5">
-            <h2 class="text-[#f4f4f0] text-xl font-bold"
+            <h2 class="text-[#f4f4f0] text-xl font-bold mb-5"
             style="font-family: 'Press Start 2P', cursive;">Delivery Ball</h2>
 
              <p class="text-[#F4F4F0] mt-4 text-base"
@@ -131,7 +149,13 @@ style="clip-path: polygon(
                 Play
             </a>
 
+
         </div>
+
+<img src="delivery-ball.webp"
+     alt=""
+     class="absolute bottom-[-12px] w-16 h-16 object-contain poisnter-events-none"
+     style="left: calc(50% - 24px); animation: ball-bounce 0.8s ease-in infinite;">
     </div>
 </div>
 </div>
