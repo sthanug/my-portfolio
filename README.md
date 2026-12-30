@@ -8,7 +8,7 @@ My first HTML site, this contains all the projects I've made so far, and I will 
 
 ## AI Disclosure
 
-AI was not used at any point in the creation of this project. All artwork, code, and other content were created without AI assistance.
+AI was mostly used to help me learn, because I tried to keep it minimal for my first HTML project. Other than that, debugging was the main thing.
 
 ## License
 
